@@ -1,0 +1,14 @@
+.simple-container {
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffc2a0;
+}
+.list-container{
+  width: 600px;
+  background-color:#ffffff;
+  border-radius:10px;
+  padding: 20px;
+}
